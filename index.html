@@ -2,11 +2,11 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<title>Alkit – Beranda</title>
-<meta name="claude:search" content="Home page for Alkit, a market and street-food area guide. Shows a welcome banner, shortcuts to stand map, events and announcements, the latest food festival, and a clickable stand location map. Maroon and cream with batik-inspired blue corner ornaments.">
+<title>S2M – Beranda</title>
+<meta name="claude:search" content="Home page for S2M, a market and street-food area guide. Shows a welcome banner, shortcuts to stand map, events and announcements, the latest food festival, and a clickable stand location map. Maroon and cream with batik-inspired blue corner ornaments.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;1,600&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
 <style>
 :root{
   --maroon:#6e0f1c; --maroon-d:#4a0a13; --cream:#fbf1dd; --cream-2:#f3e4c6;
@@ -199,7 +199,7 @@ nav .acct{margin-left:auto}.acct .btn{height:40px;padding:0 16px}
 @media (max-width:900px){nav .acct{margin-left:0;order:3}}
 .ehero{position:relative;overflow:hidden;border-radius:22px;border:2px solid #e8b7ae;min-height:320px;display:grid;place-items:center;text-align:center;padding:48px 20px 90px;color:#fff;background:radial-gradient(circle at 18% 25%,rgba(255,255,255,.16),transparent 42%),radial-gradient(circle at 85% 70%,rgba(91,143,214,.35),transparent 40%),linear-gradient(135deg,#8a1424,#4a0a13)}
 .ehero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:24px;background:repeating-linear-gradient(90deg,#fff 0 26px,var(--red) 26px 52px)}
-.ehero h1{margin:0 0 10px;font:700 clamp(2.2rem,5.5vw,3.8rem)/1.05 'Cormorant Garamond',Georgia,serif}
+.ehero h1{margin:0 0 10px;font:800 clamp(2.2rem,5.5vw,3.8rem)/1.05 var(--font-d)}
 .ehero p{margin:0 0 22px;font-size:.95rem;opacity:.92}
 .rbtn{background:var(--red);color:#fff;border:0;border-radius:3px;padding:12px 26px;font:800 .78rem var(--font-b);letter-spacing:.08em;cursor:pointer}
 .rbtn:hover{background:#b81a35}
@@ -207,7 +207,7 @@ nav .acct{margin-left:auto}.acct .btn{height:40px;padding:0 16px}
 .f{display:flex;align-items:center;gap:6px;min-width:0;border:1px solid #ddd;border-radius:6px;padding:0 10px;background:#fff}
 .f input,.f select{width:100%;min-width:0;border:0;background:none;outline:none;font:inherit;font-size:.85rem;padding:12px 0;color:var(--ink)}
 .f:focus-within{border-color:var(--maroon-d)}
-.pg .etitle{text-align:center;margin:6px 0 22px;font:700 2.3rem 'Cormorant Garamond',Georgia,serif;color:var(--maroon-d)}
+.pg .etitle{text-align:center;margin:6px 0 22px;font:800 2.3rem var(--font-d);color:var(--maroon-d)}
 .egrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .ecard{position:relative;display:block;aspect-ratio:16/10;padding:0;border:0;border-radius:4px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.25);background:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 12px,transparent 12px 24px),linear-gradient(135deg,var(--c1),var(--c2))}
 .eem{position:absolute;right:9%;top:8%;font-size:clamp(3.5rem,9vw,6rem);filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}
@@ -244,6 +244,18 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
 .la b{margin-left:auto;background:var(--maroon-d);color:#fff;border-radius:99px;padding:0 8px;font-size:.75rem}
 .hm.pj .zone{display:none}
 .la .dot{font-size:.88rem}
+/* popup konfirmasi keluar */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(40,5,10,.6)}
+.modal[hidden]{display:none}
+.mbox{width:min(400px,100%);background:var(--cream);border:2px solid #e8b7ae;border-radius:22px;box-shadow:0 6px 0 rgba(0,0,0,.2),0 16px 40px rgba(0,0,0,.4);padding:26px 24px 22px;text-align:center;animation:mpop .18s ease-out}
+.mbox .mic{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:var(--cream-2);display:grid;place-items:center;font-size:2rem}
+.mbox h3{margin:0 0 6px;font:800 1.35rem var(--font-d);color:var(--maroon-d)}
+.mbox p{margin:0 0 20px;color:var(--muted);line-height:1.4}
+.mact{display:flex;gap:10px}.mact .btn{flex:1;justify-content:center}
+.btn.ghost{background:#fff;color:var(--maroon-d);border:2px solid var(--maroon-d)}
+.btn.ghost:hover{background:var(--cream-2)}
+@keyframes mpop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.mbox{animation:none}}
 </style>
 </head>
 <body>
@@ -252,7 +264,7 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
   <div class="scrim" id="scrim"></div>
   <nav class="card">
     <a class="logo" href="#beranda">
-      <svg viewBox="0 0 40 40"><path d="M20 3c4 5 5 10 0 15-5-5-4-10 0-15z" fill="#e6a23c"/><path d="M4 16c7-2 12 2 14 10-7 2-13-2-14-10zM36 16c-7-2-12 2-14 10 7 2 13-2 14-10z" fill="#b3202f"/><path d="M12 30c4 4 12 4 16 0-4 8-12 8-16 0z" fill="#3d78d8"/></svg>Alkit
+      <svg viewBox="0 0 40 40"><path d="M20 3c4 5 5 10 0 15-5-5-4-10 0-15z" fill="#e6a23c"/><path d="M4 16c7-2 12 2 14 10-7 2-13-2-14-10zM36 16c-7-2-12 2-14 10 7 2 13-2 14-10z" fill="#b3202f"/><path d="M12 30c4 4 12 4 16 0-4 8-12 8-16 0z" fill="#3d78d8"/></svg>S2M
     </a>
     <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">☰</button>
     <ul class="links" id="menu">
@@ -274,12 +286,12 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
   <main class="view" id="v-beranda"><section class="card hero">
     <button class="arrow l" aria-label="Sebelumnya">‹</button>
     <div>
-      <h1>Selamat Datang di <b>Alkit!</b></h1>
+      <h1>Selamat Datang di <b>S2M!</b></h1>
       <p>Temukan lokasi penjual, informasi event, dan jelajahi denah stand dengan mudah!</p>
     </div>
-    <div class="scene" role="img" aria-label="Ilustrasi pasar Alkit">
+    <div class="scene" role="img" aria-label="Ilustrasi pasar S2M">
       <div class="sky"></div><div class="tree a"></div><div class="tree b"></div>
-      <div class="bldg"><div class="sign">ALKIT</div><div class="door"></div></div>
+      <div class="bldg"><div class="sign">S2M</div><div class="door"></div></div>
       <div class="stall s1"><div class="aw"></div><div class="tb"></div></div>
       <div class="stall s2"><div class="aw"></div><div class="tb"></div></div>
       <div class="ground"></div>
@@ -289,7 +301,7 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
   </section>
 
   <section class="quick">
-    <a class="card q" href="#peta"><span class="ic">🗺️</span><div><h3>Denah Lokasi</h3><p>Lihat letak stand di Alkit</p></div><span class="go">→</span></a>
+    <a class="card q" href="#peta"><span class="ic">🗺️</span><div><h3>Denah Lokasi</h3><p>Lihat letak stand di S2M</p></div><span class="go">→</span></a>
     <a class="card q" href="#event"><span class="ic">📅</span><div><h3>Informasi Event</h3><p>Ketahui event terbaru</p></div><span class="go">→</span></a>
     <a class="card q" href="#pengumuman"><span class="ic">📣</span><div><h3>Pengumuman</h3><p>Dapatkan informasi penting</p></div><span class="go">→</span></a>
   </section>
@@ -298,11 +310,11 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
     <article class="card panel">
       <div class="ph"><span class="pill">✷ Event Terbaru</span><a class="more plain" href="#event">Lihat Semua →</a></div>
       <div class="event">
-        <div class="poster"><span>FESTIVAL</span><b>KULINER<br>ALKIT</b></div>
+        <div class="poster"><span>FESTIVAL</span><b>KULINER<br>S2M</b></div>
         <div>
-          <h4>Festival Kuliner Alkit 2026</h4>
-          <ul><li>📅 12 – 14 Desember 2026</li><li>📍 Area Alkit</li></ul>
-          <p>Nikmati berbagai jajanan lezat dari UMKM lokal di Alkit!</p>
+          <h4>Festival Kuliner S2M 2026</h4>
+          <ul><li>📅 12 – 14 Desember 2026</li><li>📍 Area S2M</li></ul>
+          <p>Nikmati berbagai jajanan lezat dari UMKM lokal di S2M!</p>
           <a class="btn" href="#event">Lihat Detail →</a>
         </div>
       </div>
@@ -325,7 +337,7 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
 
 <main class="view" id="v-event" hidden>
   <section class="ehero">
-    <div><h1>Event Terbaru di Alkit</h1><p>Jajanan lezat, bazar UMKM, dan hiburan untuk seluruh keluarga.</p><button class="rbtn" type="button" id="evCta">LIHAT EVENT</button></div>
+    <div><h1>Event Terbaru di S2M</h1><p>Jajanan lezat, bazar UMKM, dan hiburan untuk seluruh keluarga.</p><button class="rbtn" type="button" id="evCta">LIHAT EVENT</button></div>
   </section>
   <form class="efilter" id="evf" role="search">
     <label class="f"><input id="evq" type="search" placeholder="Cari event" aria-label="Cari event"><span aria-hidden="true">🔍</span></label>
@@ -344,7 +356,7 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
 
 <main class="view" id="v-peta" hidden>
   <section class="card pg dm" id="dmInfo" hidden>
-    <div class="dm-head"><div><h2>Peta Lokasi Alkid</h2><p>Pilih area untuk melihat stand dan penjual di dalamnya</p></div></div>
+    <div class="dm-head"><div><h2>Peta Lokasi S2M</h2><p>Pilih area untuk melihat stand dan penjual di dalamnya</p></div></div>
     <div class="dm-body">
       <div><div class="tabs" id="iTabs"></div><div class="dm-list" id="iList"></div></div>
       <div class="dm-map"><div class="surf" id="iSurf"><div class="mplaza"><span>🏵️</span></div>
@@ -355,7 +367,7 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
     </div>
   </section>
   <section class="card pg dm" id="dmFull">
-    <div class="dm-head"><div><h2>Denah Lokasi Alkid</h2><p id="dmCount"></p></div>
+    <div class="dm-head"><div><h2>Denah Lokasi S2M</h2><p id="dmCount"></p></div>
       <label class="sort">Urutkan: <select id="sortSel"><option value="no">Nomor stand</option><option value="free">Tersedia dulu</option><option value="price">Harga terendah</option></select></label></div>
     <div class="dm-body" id="dmBody">
       <div class="dm-list" id="dmList"></div>
@@ -379,6 +391,17 @@ select option:checked,select option:hover{background:#6e0f1c;color:#fff}
   <section class="card pg"><h2>Pengumuman Terbaru</h2><div id="anlist"></div></section>
 </main>
 </div>
+<div class="modal" id="lo" hidden>
+  <div class="mbox" role="alertdialog" aria-modal="true" aria-labelledby="loT" aria-describedby="loD">
+    <div class="mic" aria-hidden="true">👋</div>
+    <h3 id="loT">Keluar dari akun?</h3>
+    <p id="loD">Apakah Anda yakin ingin keluar?</p>
+    <div class="mact">
+      <button class="btn ghost" type="button" id="loNo">Batal</button>
+      <button class="btn" type="button" id="loOk">Ya, Keluar</button>
+    </div>
+  </div>
+</div>
 <script>
 /* ---- router ---- */
 const NAMES={beranda:"Beranda",event:"Event",peta:"Denah Lokasi",pengumuman:"Pengumuman"};
@@ -391,19 +414,19 @@ function route(){
   let h=location.hash.slice(1);if(!NAMES[h])h="beranda";
   Object.keys(NAMES).forEach(v=>document.getElementById("v-"+v).hidden=v!==h);
   document.querySelectorAll(".links a").forEach(a=>{const on=a.getAttribute("href")==="#"+h;a.classList.toggle("on",on);on?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
-  setMenu(false);document.title="Alkit – "+NAMES[h];window.scrollTo(0,0);
+  setMenu(false);document.title="S2M – "+NAMES[h];window.scrollTo(0,0);
 }
 addEventListener("hashchange",route);
 /* ---- event ---- */
 const $=id=>document.getElementById(id);
 const EV=[
-["Festival Kuliner Alkit 2026","12 – 14 Desember 2026","Area Alkit","Nikmati berbagai jajanan lezat dari UMKM lokal di Alkit!","Berlangsung","on","🍜",["#b3202f","#6e0f1c"]],
+["Festival Kuliner S2M 2026","12 – 14 Desember 2026","Area S2M","Nikmati berbagai jajanan lezat dari UMKM lokal di S2M!","Berlangsung","on","🍜",["#b3202f","#6e0f1c"]],
 ["Market Day","20 Desember 2026","Area Utara","Belanja produk UMKM pilihan dengan harga bersahabat.","Akan Datang","soon","🛍️",["#3d78d8","#1d3f80"]],
 ["Pentas Musik Rakyat","27 Desember 2026","Area Barat","Panggung hiburan dari musisi dan seniman lokal.","Akan Datang","soon","🎵",["#e6a23c","#8a5200"]],
 ["Pasar Kerajinan","3 Januari 2027","Area Utara","Batik, anyaman, dan kerajinan tangan karya pengrajin sekitar.","Akan Datang","soon","🎨",["#8e44ad","#4a1f63"]],
-["Bazar UMKM","15 November 2026","Area Timur","Bazar tahunan pelaku UMKM sekitar Alkit.","Selesai","done","🧺",["#5f9e4a","#2f5a22"]],
-["Lomba Masak UMKM","8 November 2026","Area Alkit","Lomba masak antarpelaku UMKM dengan juri tamu.","Selesai","done","🍳",["#d2691e","#7a3a0e"]]];
-const EVS=[["Bakso Mantap","Makanan","Bakso kuah spesial","🍲","A01",[0,1]],["Es Teh Manis","Minuman","Teh dingin segar","🧋","A05",[0,1,2,4]],["Seblak Pedas","Makanan","Seblak pedas gurih","🌶️","A03",[0,4]],["Sate Ayam Pak Joko","Makanan","Sate ayam bumbu kacang","🍢","A09",[0,5]],["Kopi Alkit","Minuman","Kopi tubruk dan kopi susu","☕","A12",[0,1,2]],["Batik Rara","Kerajinan","Kain dan kemeja batik","👘","A15",[1,3,4]],["Gudeg Bu Tini","Makanan","Gudeg manggar komplet","🍛","A18",[0,5]],["Tahu Crispy","Camilan","Tahu goreng renyah","🥟","A20",[0,4]]];
+["Bazar UMKM","15 November 2026","Area Timur","Bazar tahunan pelaku UMKM sekitar S2M.","Selesai","done","🧺",["#5f9e4a","#2f5a22"]],
+["Lomba Masak UMKM","8 November 2026","Area S2M","Lomba masak antarpelaku UMKM dengan juri tamu.","Selesai","done","🍳",["#d2691e","#7a3a0e"]]];
+const EVS=[["Bakso Mantap","Makanan","Bakso kuah spesial","🍲","A01",[0,1]],["Es Teh Manis","Minuman","Teh dingin segar","🧋","A05",[0,1,2,4]],["Seblak Pedas","Makanan","Seblak pedas gurih","🌶️","A03",[0,4]],["Sate Ayam Pak Joko","Makanan","Sate ayam bumbu kacang","🍢","A09",[0,5]],["Kopi S2M","Minuman","Kopi tubruk dan kopi susu","☕","A12",[0,1,2]],["Batik Rara","Kerajinan","Kain dan kemeja batik","👘","A15",[1,3,4]],["Gudeg Bu Tini","Makanan","Gudeg manggar komplet","🍛","A18",[0,5]],["Tahu Crispy","Camilan","Tahu goreng renyah","🥟","A20",[0,4]]];
 let evSel=0;
 function evFiltered(){const q=$("evq").value.trim().toLowerCase(),m=$("evm").value,s=$("evs").value;
   return EV.map((e,i)=>({e,i})).filter(({e,i})=>{
@@ -423,7 +446,7 @@ $("evf").addEventListener("submit",e=>{e.preventDefault();renderEv();$("evgrid")
 $("evCta").onclick=()=>$("evgrid").scrollIntoView({behavior:"smooth"});
 renderEv();
 /* ---- pengumuman ---- */
-const AN=[["📣","Pemberitahuan Event!","10 Desember 2026","Festival Kuliner Alkit akan segera dimulai pada 12 – 14 Desember 2026. Jangan lupa kunjungi dan ramaikan!"],["🧹","Jadwal Kebersihan Area","8 Desember 2026","Area Alkit dibersihkan setiap Senin pukul 06.00. Mohon rapikan stand sebelum jam tersebut."],["🅿️","Parkir Tambahan","5 Desember 2026","Parkir tambahan dibuka di sisi timur selama festival berlangsung."]];
+const AN=[["📣","Pemberitahuan Event!","10 Desember 2026","Festival Kuliner S2M akan segera dimulai pada 12 – 14 Desember 2026. Jangan lupa kunjungi dan ramaikan!"],["🧹","Jadwal Kebersihan Area","8 Desember 2026","Area S2M dibersihkan setiap Senin pukul 06.00. Mohon rapikan stand sebelum jam tersebut."],["🅿️","Parkir Tambahan","5 Desember 2026","Parkir tambahan dibuka di sisi timur selama festival berlangsung."]];
 document.getElementById("anlist").innerHTML=AN.map(a=>`<article class="ann"><div class="im">${a[0]}</div><div><h3>${a[1]}</h3><small>${a[2]}</small><p>${a[3]}</p></div></article>`).join("");
 /* ---- denah lokasi ---- */
 const SELL=[["Bakso Mantap","Makanan","Area Utara","Bakso lezat dengan kuah spesial!","🍲"],["Es Teh Manis","Minuman","Area Timur","Teh dingin segar untuk cuaca panas.","🧋"],["Seblak Pedas","Makanan","Area Selatan","Seblak pedas gurih dengan topping lengkap.","🌶️"]];
@@ -447,7 +470,7 @@ function renderPins(){pins.innerHTML=ST.map(s=>{const[t,c]=stat(s);return `<butt
 function renderFl(){
   if(cur===null){fl.hidden=true;return}
   const s=ST[cur],[t,c]=stat(s),v=s.full?SELL[s.i%3]:null;fl.hidden=false;
-  fl.innerHTML=`<div class="fim">${v?v[4]:"🏪"}</div><div><div class="ftop"><span class="dot ${c}">${t}</span><button class="ib fv${s.fav?" on":""}" data-fav="${s.i}" type="button" aria-label="Favorit">♥</button></div><h3>${v?v[0]:"Stand "+s.id}</h3><p class="fm"><span>${v?v[1]:"Kosong"}</span><span>Stand ${s.id}</span><span>${rp(s.price)}</span></p><p class="ad">📍 ${s.area}, Alkit</p>${s.full?"":`<button class="btn sm" data-pick="${s.i}" type="button">${s.pick?"Batal Pilih":"Pilih Stand"}</button>`}</div>`}
+  fl.innerHTML=`<div class="fim">${v?v[4]:"🏪"}</div><div><div class="ftop"><span class="dot ${c}">${t}</span><button class="ib fv${s.fav?" on":""}" data-fav="${s.i}" type="button" aria-label="Favorit">♥</button></div><h3>${v?v[0]:"Stand "+s.id}</h3><p class="fm"><span>${v?v[1]:"Kosong"}</span><span>Stand ${s.id}</span><span>${rp(s.price)}</span></p><p class="ad">📍 ${s.area}, S2M</p>${s.full?"":`<button class="btn sm" data-pick="${s.i}" type="button">${s.pick?"Batal Pilih":"Pilih Stand"}</button>`}</div>`}
 function renderAll(){renderList();renderPins();renderFl()}
 function select(i){cur=i;surf.style.transformOrigin=ST[i].x+"% "+ST[i].y+"%";renderAll();const el=dl.querySelector(".sc.on");if(el)el.scrollIntoView({block:"nearest",behavior:"smooth"})}
 document.getElementById("v-peta").addEventListener("click",e=>{
@@ -468,7 +491,21 @@ function menu2(o){amenu.hidden=!o;acctBtn.setAttribute("aria-expanded",o)}
 acctBtn.onclick=e=>{e.stopPropagation();menu2(amenu.hidden)};
 document.addEventListener("click",()=>menu2(false));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")menu2(false)});
-amenu.onclick=e=>{const b=e.target.closest("[data-role]");if(b)setRole(b.dataset.role==="keluar"?null:b.dataset.role)};
+function goHome(){if(location.hash!=="#beranda")location.hash="#beranda";route()}
+const lo=document.getElementById("lo"),loOk=document.getElementById("loOk"),loNo=document.getElementById("loNo");let loFocus=null;
+function askLogout(){loFocus=document.activeElement;lo.hidden=false;document.body.style.overflow="hidden";loNo.focus()}
+function closeLogout(){lo.hidden=true;document.body.style.overflow="";if(loFocus&&loFocus.focus)loFocus.focus()}
+amenu.onclick=e=>{const b=e.target.closest("[data-role]");if(!b)return;
+  if(b.dataset.role==="keluar")askLogout();
+  else{setRole(b.dataset.role);goHome()}};
+loNo.onclick=closeLogout;
+loOk.onclick=()=>{closeLogout();setRole(null);goHome()};
+lo.addEventListener("click",e=>{if(e.target===lo)closeLogout()});
+lo.addEventListener("keydown",e=>{
+  if(e.key==="Escape")closeLogout();
+  if(e.key==="Tab"){const f=[loNo,loOk],i=f.indexOf(document.activeElement);
+    if(e.shiftKey&&i<=0){e.preventDefault();loOk.focus()}
+    else if(!e.shiftKey&&i===1){e.preventDefault();loNo.focus()}}});
 function setRole(r){
   acctLbl.textContent=r==="penjual"?"Penjual":r==="pengunjung"?"Pengunjung":"Login";
   document.getElementById("outLi").hidden=!r;
