@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>S2M – Beranda</title>
-<meta name="claude:search" content="Home page for S2M, a market and street-food area guide. Shows a welcome banner, shortcuts to stand map, events and announcements, the latest food festival, and a clickable stand location map. Maroon and cream with batik-inspired blue corner ornaments.">
+<meta name="claude:search" content="Home page for Smart Stall Mapping (S2M), a market and street-food area guide. Shows a welcome banner, shortcuts to stand map, events and announcements, the latest food festival, and a clickable stand location map. Maroon and cream with batik-inspired blue corner ornaments.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -336,6 +336,11 @@ nav{flex-wrap:nowrap}
 .event .himg{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;display:block}
 .hdesc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:640px){.dtbl{grid-template-columns:1fr;gap:0}.dtbl dd{margin-bottom:8px}}
+#evq::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.fclr{border:0;background:none;color:var(--maroon-d);cursor:pointer;font-size:.9rem;padding:4px 6px}.fclr[hidden]{display:none}
+.efilter{scroll-margin-top:12px}
+.hero h1 b{font-size:1.05em;line-height:1.05}
+.scene .sign{font-size:.7rem;line-height:1.1;letter-spacing:.02em;text-align:center;padding:3px 12px;white-space:nowrap}
 </style>
 <link rel="icon" type="image/png" href="data:image/png;base64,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">
 </head>
@@ -373,12 +378,12 @@ nav{flex-wrap:nowrap}
   <main class="view" id="v-beranda"><section class="card hero">
     <button class="arrow l" aria-label="Sebelumnya">‹</button>
     <div>
-      <h1>Selamat Datang di <b>S2M!</b></h1>
+      <h1>Selamat Datang di <b>Smart Stall Mapping!</b></h1>
       <p>Temukan lokasi penjual, informasi event, dan jelajahi denah stand dengan mudah!</p>
     </div>
-    <div class="scene" role="img" aria-label="Ilustrasi pasar S2M">
+    <div class="scene" role="img" aria-label="Ilustrasi pasar Smart Stall Mapping">
       <div class="sky"></div><div class="tree a"></div><div class="tree b"></div>
-      <div class="bldg"><div class="sign">S2M</div><div class="door"></div></div>
+      <div class="bldg"><div class="sign">Smart Stall Mapping</div><div class="door"></div></div>
       <div class="stall s1"><div class="aw"></div><div class="tb"></div></div>
       <div class="stall s2"><div class="aw"></div><div class="tb"></div></div>
       <div class="ground"></div>
@@ -388,7 +393,7 @@ nav{flex-wrap:nowrap}
   </section>
 
   <section class="quick">
-    <a class="card q" href="#peta"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#3d78d8"/><path d="M12 18 24 14v32l-12 4z" fill="#fbf1dd"/><path d="M24 14 40 18v32l-16-4z" fill="#a9c8f0"/><path d="M40 18l12-4v32l-12 4z" fill="#fbf1dd"/><path d="M32 21c-4.4 0-8 3.4-8 7.6 0 5.6 8 13.4 8 13.4s8-7.800 8-13.400C40 24.400 36.400 21 32 21z" fill="#d6213f"/><circle cx="32" cy="28.500" r="3" fill="#fff"/></svg></span><div><h3>Denah Lokasi</h3><p>Lihat letak stand di S2M</p></div><span class="go">→</span></a>
+    <a class="card q" href="#peta"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#3d78d8"/><path d="M12 18 24 14v32l-12 4z" fill="#fbf1dd"/><path d="M24 14 40 18v32l-16-4z" fill="#a9c8f0"/><path d="M40 18l12-4v32l-12 4z" fill="#fbf1dd"/><path d="M32 21c-4.4 0-8 3.4-8 7.6 0 5.6 8 13.4 8 13.4s8-7.800 8-13.400C40 24.400 36.400 21 32 21z" fill="#d6213f"/><circle cx="32" cy="28.500" r="3" fill="#fff"/></svg></span><div><h3>Denah Lokasi</h3><p>Lihat letak stand di Smart Stall Mapping</p></div><span class="go">→</span></a>
     <a class="card q" href="#event"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#6e0f1c"/><rect x="14" y="16" width="36" height="34" rx="6" fill="#fbf1dd"/><path d="M14 22a6 6 0 0 1 6-6h24a6 6 0 0 1 6 6v6H14z" fill="#d6213f"/><rect x="22" y="10" width="5" height="11" rx="2.500" fill="#fbf1dd" stroke="#6e0f1c" stroke-width="2"/><rect x="37" y="10" width="5" height="11" rx="2.500" fill="#fbf1dd" stroke="#6e0f1c" stroke-width="2"/><g fill="#6e0f1c"><rect x="20" y="34" width="6" height="5" rx="1.500"/><rect x="29" y="34" width="6" height="5" rx="1.500"/><rect x="38" y="34" width="6" height="5" rx="1.500"/><rect x="20" y="42" width="6" height="5" rx="1.500"/><rect x="29" y="42" width="6" height="5" rx="1.500"/></g></svg></span><div><h3>Informasi Event</h3><p>Ketahui event terbaru</p></div><span class="go">→</span></a>
     <a class="card q" href="#pengumuman"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#e6a23c"/><path d="M14 27a3 3 0 0 1 3-3h7l19-10v36L24 40h-7a3 3 0 0 1-3-3z" fill="#fbf1dd"/><rect x="19" y="39" width="7" height="12" rx="3" fill="#fbf1dd"/><path d="M48 25c4 4 4 10 0 14" fill="none" stroke="#fbf1dd" stroke-width="3.500" stroke-linecap="round"/></svg></span><div><h3>Pengumuman</h3><p>Dapatkan informasi penting</p></div><span class="go">→</span></a>
   </section>
@@ -420,7 +425,7 @@ nav{flex-wrap:nowrap}
     <span class="eic" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#6e0f1c"/><rect x="14" y="16" width="36" height="34" rx="6" fill="#fbf1dd"/><path d="M14 22a6 6 0 0 1 6-6h24a6 6 0 0 1 6 6v6H14z" fill="#d6213f"/><rect x="22" y="10" width="5" height="11" rx="2.500" fill="#fbf1dd" stroke="#6e0f1c" stroke-width="2"/><rect x="37" y="10" width="5" height="11" rx="2.500" fill="#fbf1dd" stroke="#6e0f1c" stroke-width="2"/><g fill="#6e0f1c"><rect x="20" y="34" width="6" height="5" rx="1.500"/><rect x="29" y="34" width="6" height="5" rx="1.500"/><rect x="38" y="34" width="6" height="5" rx="1.500"/><rect x="20" y="42" width="6" height="5" rx="1.500"/><rect x="29" y="42" width="6" height="5" rx="1.500"/></g></svg></span>
   </section>
   <form class="card efilter" id="evf" role="search">
-    <label class="f"><input id="evq" type="search" placeholder="Cari event" aria-label="Cari event"><span aria-hidden="true">🔍</span></label>
+    <label class="f"><input id="evq" type="search" placeholder="Cari event" aria-label="Cari event"><button type="button" class="fclr" id="evClr" aria-label="Hapus pencarian" hidden>✕</button><span aria-hidden="true">🔍</span></label>
     <label class="f"><select id="evm" aria-label="Bulan"><option value="">Semua bulan</option><option value="November 2026">November 2026</option><option value="Desember 2026">Desember 2026</option><option value="Januari 2027">Januari 2027</option></select></label>
     <label class="f"><select id="evs" aria-label="Status"><option value="">Semua status</option><option value="Berlangsung">Berlangsung</option><option value="Akan Datang">Akan Datang</option><option value="Selesai">Selesai</option></select></label>
     <button class="btn" type="submit">Cari</button>
@@ -495,11 +500,11 @@ const EN={
 "🙋 Masuk sebagai Pengunjung":"🙋 Log in as Visitor","Lihat peta dan info stand":"View the map and stand info",
 "Masa Sewa":"Rental Period","Penjual":"Seller","Pengunjung":"Visitor","Bahasa":"Language",
 "Buka menu":"Open menu","Tutup menu":"Close menu","Sebelumnya":"Previous","Berikutnya":"Next","Tutup":"Close",
-"Ilustrasi pasar S2M":"S2M market illustration","Cari event":"Search events","Bulan":"Month",
+"Ilustrasi pasar Smart Stall Mapping":"Smart Stall Mapping market illustration","Cari event":"Search events","Bulan":"Month",
 "Perlebar peta":"Expand map","Tampilkan label":"Show labels","Atur ulang peta":"Reset map","Perbesar":"Zoom in","Perkecil":"Zoom out","Favorit":"Favorite",
 "Selamat Datang di":"Welcome to",
 "Temukan lokasi penjual, informasi event, dan jelajahi denah stand dengan mudah!":"Find seller locations, event information, and explore the stand layout with ease!",
-"Lihat letak stand di S2M":"See where the stands are at S2M","Informasi Event":"Event Information","Ketahui event terbaru":"Find out about the latest events",
+"Lihat letak stand di Smart Stall Mapping":"See where the stands are at Smart Stall Mapping","Informasi Event":"Event Information","Ketahui event terbaru":"Find out about the latest events",
 "Dapatkan informasi penting":"Get important information",
 "Event Terbaru":"Latest Events","Lihat Semua →":"See All →","FESTIVAL":"FOOD","KULINER":"FESTIVAL",
 "Festival Kuliner S2M 2026":"S2M Food Festival 2026","📅 12 – 14 Desember 2026":"📅 12 – 14 December 2026","📍 Area S2M":"📍 S2M Area",
@@ -576,11 +581,18 @@ function refreshSt(e){const x=e[8],n=new Date(),s=new Date(x.start+"T00:00:00"),
 function buildMonths(){const sel=$("evm"),cur=sel.value;
   const ms=[...new Map(EV.map(e=>{const d=new Date(e[8].start+"T00:00:00");return [d.getFullYear()*100+d.getMonth(),MID[d.getMonth()]+" "+d.getFullYear()]})).entries()].sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
   sel.innerHTML=`<option value="">${T("Semua bulan")}</option>`+ms.map(m=>`<option value="${m}">${T(m)}</option>`).join("");sel.value=cur}
-function evFiltered(){const q=$("evq").value.trim().toLowerCase(),m=$("evm").value,s=$("evs").value;
-  return EV.map((e,i)=>({e,i})).filter(({e,i})=>{
-    const both=a=>a.join(" ")+" "+a.map(trEN).join(" ");
-    const txt=(both(e.slice(0,5).concat([e[8].tema,e[8].waktu,e[8].jumlah],e[8].keg))+" "+EVS.filter(v=>v[5].includes(i)).map(v=>both([v[0],v[1],v[2]])).join(" ")).toLowerCase();
-    return (!q||q.split(/\s+/).every(w=>txt.includes(w)))&&(!m||e[1].includes(m))&&(!s||e[4]===s)})}
+const nrm=s=>String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[–—-]/g," ");
+function near(a,b){if(a===b)return true;const la=a.length,lb=b.length;if(Math.abs(la-lb)>1)return false;let i=0;while(i<la&&i<lb&&a[i]===b[i])i++;
+  if(la===lb)return a.slice(i+1)===b.slice(i+1);if(la>lb)return a.slice(i+1)===b.slice(i);return b.slice(i+1)===a.slice(i)}
+var evFuzzy=false;
+function evFiltered(){
+  const q=nrm($("evq").value.trim()),m=$("evm").value,s=$("evs").value,qs=q.split(/\s+/).filter(Boolean);
+  const both=a=>a.join(" ")+" "+a.map(trEN).join(" ");
+  const base=EV.map((e,i)=>{const txt=nrm(both(e.slice(0,5).concat([e[8].tema,e[8].waktu,e[8].jumlah],e[8].keg))+" "+EVS.filter(v=>v[5].includes(i)).map(v=>both([v[0],v[1],v[2]])).join(" "));
+    return {e,i,txt,ws:txt.split(/[^a-z0-9]+/)}}).filter(({e})=>(!m||e[1].includes(m))&&(!s||e[4]===s));
+  let r=base.filter(o=>qs.every(w=>o.txt.includes(w)));evFuzzy=false;
+  if(!r.length&&qs.length){r=base.filter(o=>qs.every(w=>o.txt.includes(w)||(w.length>=4&&o.ws.some(x=>x.length>=3&&near(w,x)))));evFuzzy=r.length>0}
+  return r}
 function renderHomeEv(){const el=$("hEv");if(!el)return;
   const ids=EV.map((e,i)=>i),up=ids.filter(i=>EV[i][5]!=="done").sort((a,b)=>EV[a][8].start.localeCompare(EV[b][8].start));
   const i=up.length?up[0]:ids.sort((a,b)=>EV[b][8].start.localeCompare(EV[a][8].start))[0],e=EV[i],x=e[8];
@@ -588,7 +600,7 @@ function renderHomeEv(){const el=$("hEv");if(!el)return;
 function renderEv(){
   EV.forEach(refreshSt);
   const sel=$("evm");if(sel.dataset.lg!==lang){buildMonths();sel.dataset.lg=lang}
-  const l=evFiltered();$("ecount").textContent=lang==="en"?l.length+(l.length===1?" event found":" events found"):l.length+" event ditemukan";
+  const l=evFiltered();$("ecount").textContent=(lang==="en"?l.length+(l.length===1?" event found":" events found"):l.length+" event ditemukan")+(evFuzzy?(lang==="en"?" · closest matches":" · hasil yang mirip"):"");
   $("egrid").innerHTML=l.map(({e,i})=>`<button type="button" class="ecard" data-i="${i}" style="--c1:${e[7][0]};--c2:${e[7][1]}" aria-haspopup="dialog"><span class="eem eimg" role="img" aria-label="${e[8].alt}" style="background-image:url('${e[8].img}')"></span><span class="ebody"><h3>${T(e[0])}</h3><p>${MCAL} ${T(e[1])}</p><p>${MPIN} ${T(e[2])}</p><i class="badge b-${e[5]}">${T(e[4])}</i></span><span class="go" aria-hidden="true">→</span></button>`).join("")||`<p class="ls">${T("Tidak ada event yang cocok.")}</p>`;
   renderHomeEv();
 }
@@ -615,7 +627,12 @@ edm.addEventListener("keydown",e=>{
   if(e.key==="Tab"){const f=[...edm.querySelectorAll("button,a[href]")],a=f[0],z=f[f.length-1];
     if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
     else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
-["evq","evm","evs"].forEach(id=>$(id).addEventListener("input",renderEv));
+let evT=null;
+function evTyped(){renderEv();$("evClr").hidden=!$("evq").value;clearTimeout(evT);
+  evT=setTimeout(()=>{if($("egrid").getBoundingClientRect().top>innerHeight*.75)$("evf").scrollIntoView({behavior:"smooth",block:"start"})},450)}
+["input","search","change","compositionend"].forEach(n=>$("evq").addEventListener(n,evTyped));
+["evm","evs"].forEach(id=>{$(id).addEventListener("input",renderEv);$(id).addEventListener("change",renderEv)});
+$("evClr").onclick=()=>{$("evq").value="";$("evClr").hidden=true;renderEv();$("evq").focus()};
 $("evf").addEventListener("submit",e=>{e.preventDefault();renderEv();$("evgrid").scrollIntoView({behavior:"smooth"})});
 $("evCta").onclick=()=>$("evgrid").scrollIntoView({behavior:"smooth"});
 renderEv();
